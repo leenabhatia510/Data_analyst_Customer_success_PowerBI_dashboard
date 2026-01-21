@@ -1,0 +1,1 @@
+This Power BI dashboard presents insights into the key factors influencing customer renewal and churn. It is designed to support Customer Success leadership in identifying risk signals and prioritizing targeted interventions to improve the current renewal rate.
